@@ -1,4 +1,4 @@
-# Project / Exercise from the first class
+# Medical exam
 
 The exam consists of 200 single-choice questions, and is implemented in two versions.
 
@@ -8,15 +8,14 @@ Each card contains the answers to 100 questions. The 6th character is a space, t
 
 The purpose of the exercise is to see how many students have passed. The threshold for passing is 60%.
 
+# Results
+The best students passed exam with ID: 
 
-# Projekt /  Ćwiczenie z pierwszych zajęć
+<img width="225" height="81" alt="image" src="https://github.com/user-attachments/assets/f626f3db-b16d-4a8b-abc7-0c342970cc23" />
 
-Egzamin składa się z 200 pytań jednokrotnego wyboru i realizowany jest w dwóch wersjach.
+**More details** in [Results.xlsx](https://github.com/user-attachments/files/23912774/Results.xlsx)
 
-W pliku egzaminy pierwsze 4 znaki to identyfikator studenta - 0001, 5 znak to identyfikator karty odpowiedzi.
+# How it was done
+In egzamin.txt file we have answers and student ID in string format. I needed to read that file, then process that according to the key in Klucz.xlsx.
 
-Każda karta zawiera odpowiedzi na 100 pytań. 6 znak to spacja, 7 to identyfikator wersji egzaminu, a od 8 znaku są odpowiedzi na pytania.
-
-Celem ćwiczenia jest sprawdzić, ile studentów zdało. Próg zdawalności to 60%.
-
- 
+In other words I checked which answer is correct in egzamin.txt thanks for Klucz.xlsx. Means I read both file, then process data inside of them, then I checked whether the answers were correct and assigned points to the specified student ID.
